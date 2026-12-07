@@ -1,11 +1,12 @@
-extends CharacterBody2D
+extends Node2D
 var move_speed = 0
 var current_direction = 0
+@export var player_char: CharacterBody2D
 
 func _physics_process(delta: float) -> void:
 	if current_direction != 0:
-		velocity.x = current_direction * move_speed
-		move_and_slide()
+		player_char.velocity.x = current_direction * move_speed
+		player_char.move_and_slide()
 
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("move_left") or Input.is_action_just_pressed("move_right"):

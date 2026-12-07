@@ -7,6 +7,7 @@ class_name Hitbox
 @export var DebugMeshNode: MeshInstance2D
 @export var debugCollView = false
 
+
 func _ready():
 	#Assuming they are all circles... need to change code if we want other shapes
 	CollisionNode.shape.radius = size
@@ -17,4 +18,4 @@ func _ready():
 
 
 func _on_area_entered(area: Area2D) -> void:
-	print("Hurtbox detected")
+	area.FighterNode.take_damage(damage)

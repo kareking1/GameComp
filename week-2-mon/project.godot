@@ -12,9 +12,9 @@ config_version=5
 
 config/name="Week2Mon"
 run/main_scene="uid://csblhersdelgb"
->>>>>>> d38c6a9cb291499fb86f39203c975d710b78ddc0
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+>>>>>>>d38c6a9cb291499fb86f39203c975d710b78ddc0config/features=PackedStringArray("4.7", "Forward Plus")
 
 [display]
 

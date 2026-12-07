@@ -1,16 +1,24 @@
 [gd_scene format=3 uid="uid://csblhersdelgb"]
 
+[ext_resource type="Script" uid="uid://cb4qqdjkm1xjy" path="res://character_movement.gd" id="1_0hol4"]
 [ext_resource type="PackedScene" uid="uid://bvv6um3femebc" path="res://hitbox.tscn" id="1_wtcfe"]
 [ext_resource type="PackedScene" uid="uid://46343s4seoul" path="res://hurtbox.tscn" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://djbvfw3kpousc" path="res://character.tscn" id="3_epypp"]
 
-[node name="Node2D" type="Node2D" unique_id=870470149]
+[node name="Node2D" type="Node2D" unique_id=870470149 node_paths=PackedStringArray("player_char")]
+script = ExtResource("1_0hol4")
+player_char = NodePath("CharacterBody2D")
 
 [node name="Hitbox" parent="." unique_id=453751854 instance=ExtResource("1_wtcfe")]
 position = Vector2(379, 228)
+damage = 400
 size = 120
 debugCollView = true
 
-[node name="Hurtbox" parent="." unique_id=717207164 instance=ExtResource("2_0e48y")]
-position = Vector2(685, 225)
-size = 300
+[node name="Hurtbox" parent="." unique_id=717207164 node_paths=PackedStringArray("FighterNode") instance=ExtResource("2_0e48y")]
+position = Vector2(392, 220)
 debugCollView = true
+FighterNode = NodePath("../CharacterBody2D")
+
+[node name="CharacterBody2D" parent="." unique_id=370073943 instance=ExtResource("3_epypp")]
+position = Vector2(520, 227)
