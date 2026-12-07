@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://csblhersdelgb"]
+
+[ext_resource type="PackedScene" uid="uid://bvv6um3femebc" path="res://hitbox.tscn" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://46343s4seoul" path="res://hurtbox.tscn" id="2_0e48y"]
+
+[node name="Node2D" type="Node2D" unique_id=870470149]
+
+[node name="Hitbox" parent="." unique_id=453751854 instance=ExtResource("1_wtcfe")]
+position = Vector2(379, 228)
+size = 120
+debugCollView = true
+
+[node name="Hurtbox" parent="." unique_id=717207164 instance=ExtResource("2_0e48y")]
+position = Vector2(685, 225)
+size = 300
+debugCollView = true
