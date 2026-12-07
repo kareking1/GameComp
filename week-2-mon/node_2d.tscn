@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://csblhersdelgb"]
+
+[ext_resource type="Script" uid="uid://ddtkmpqin7rt4" path="res://Scripts/hitbox.gd" id="1_wtcfe"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_riqys"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bhunq"]
+
+[node name="Node2D" type="Node2D" unique_id=870470149]
+
+[node name="SampleHitbox" type="Area2D" parent="." unique_id=1394985725 node_paths=PackedStringArray("CollisionNode", "DebugMeshNode")]
+modulate = Color(1, 0.39607844, 0.32941177, 0.3647059)
+position = Vector2(379, 228)
+script = ExtResource("1_wtcfe")
+CollisionNode = NodePath("CollisionShape2D")
+DebugMeshNode = NodePath("MeshInstance2D")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="SampleHitbox" unique_id=1459515000]
+position = Vector2(2.9802322e-08, 2.413988e-06)
+scale = Vector2(20.02268, 20.000004)
+mesh = SubResource("SphereMesh_riqys")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SampleHitbox" unique_id=1757460723]
+shape = SubResource("CircleShape2D_bhunq")
