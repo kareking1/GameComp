@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://djbvfw3kpousc"]
 
 [ext_resource type="Script" uid="uid://c117fsgfx4s1a" path="res://Scripts/fighter.gd" id="1_glpr6"]
+[ext_resource type="PackedScene" uid="uid://46343s4seoul" path="res://hurtbox.tscn" id="2_pjt0s"]
+[ext_resource type="PackedScene" uid="uid://bvv6um3femebc" path="res://hitbox.tscn" id="3_wa5vi"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
 
@@ -17,3 +19,12 @@ shape = SubResource("CapsuleShape2D_g4v7s")
 [node name="MeshInstance2D" type="MeshInstance2D" parent="CollisionShape2D" unique_id=1350970280]
 self_modulate = Color(0.25882354, 1, 1, 1)
 mesh = SubResource("CapsuleMesh_g4v7s")
+
+[node name="Hurtbox" parent="." unique_id=717207164 node_paths=PackedStringArray("FighterNode") instance=ExtResource("2_pjt0s")]
+size = 15
+debugCollView = true
+FighterNode = NodePath("..")
+
+[node name="Hitbox" parent="." unique_id=453751854 instance=ExtResource("3_wa5vi")]
+position = Vector2(43, 1)
+size = 20
