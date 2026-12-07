@@ -1,6 +1,7 @@
 extends CharacterBody2D
 var move_speed = 0
 var current_direction = 0
+var is_moving = false
 
 func _physics_process(delta: float) -> void:
 	if current_direction != 0:
@@ -8,7 +9,7 @@ func _physics_process(delta: float) -> void:
 		move_and_slide()
 
 func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("move_left") or Input.is_action_just_pressed("move_right"):
+	if (Input.is_action_just_pressed("move_left") or Input.is_action_just_pressed("move_right")) and !is_moving:
 		#print("move")
 		lunge()
 
@@ -19,6 +20,8 @@ func lunge():
 	var direction = Input.get_axis("move_left","move_right")
 	current_direction = direction
 	move_speed = 200
+	is_moving = true
 	await wait(0.2)
 	current_direction = 0
 	move_speed = 0
+	is_moving = false
