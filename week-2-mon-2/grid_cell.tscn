@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cr4dpomjmt7io"]
+
+[ext_resource type="Texture2D" uid="uid://c37gcjbe2k1l7" path="res://crossedout.png" id="1_024bi"]
+[ext_resource type="Script" uid="uid://c78wtygxqtvc1" path="res://grid_cell.gd" id="1_yglvi"]
+
+[node name="Button" type="Button" unique_id=1286681198]
+self_modulate = Color(18.892157, 18.892157, 18.892157, 1)
+offset_right = 8.0
+offset_bottom = 8.0
+button_mask = 3
+script = ExtResource("1_yglvi")
+
+[node name="cross" type="Sprite2D" parent="." unique_id=68461758]
+visible = false
+position = Vector2(4, 4)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_024bi")
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]
+[connection signal="state_changed" from="." to="." method="_on_state_changed"]
