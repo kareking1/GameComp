@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://46343s4seoul"]
+
+[ext_resource type="Script" uid="uid://iayeldt5irf0" path="res://Scripts/hurtbox.gd" id="1_id7pq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_riqys"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_sn0t7"]
+
+[node name="Hurtbox" type="Area2D" unique_id=717207164 node_paths=PackedStringArray("CollisionNode", "DebugMeshNode")]
+collision_layer = 4
+collision_mask = 8
+script = ExtResource("1_id7pq")
+CollisionNode = NodePath("CollisionShape2D")
+DebugMeshNode = NodePath("MeshInstance2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=894652989]
+shape = SubResource("CircleShape2D_riqys")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=201643618]
+modulate = Color(0.9647059, 0.9529412, 0, 0.24705882)
+position = Vector2(-3.5762787e-07, 3.0845404e-06)
+scale = Vector2(20.02268, 20.000006)
+mesh = SubResource("SphereMesh_sn0t7")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
