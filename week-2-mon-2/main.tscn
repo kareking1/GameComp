@@ -1,33 +1,16 @@
 [gd_scene format=3 uid="uid://cmlfhahqw8ohg"]
 
-[ext_resource type="PackedScene" uid="uid://cr4dpomjmt7io" path="res://grid_cell.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://8rjcp7a8apua" path="res://grid_container.gd" id="1_0xm2m"]
 
 [node name="Node2D" type="Node2D" unique_id=1159198138]
 
-[node name="GridContainer" type="GridContainer" parent="." unique_id=74653797]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=779974198]
+position = Vector2(20, 15)
+zoom = Vector2(5, 5)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=74653797 node_paths=PackedStringArray("grid")]
 offset_right = 40.0
 offset_bottom = 40.0
-
-[node name="Button" parent="GridContainer" unique_id=1286681198 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button2" parent="GridContainer" unique_id=1517081732 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button3" parent="GridContainer" unique_id=819543768 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button4" parent="GridContainer" unique_id=2012831893 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button5" parent="GridContainer" unique_id=545400862 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button6" parent="GridContainer" unique_id=1533877176 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button7" parent="GridContainer" unique_id=1442534116 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
-
-[node name="Button8" parent="GridContainer" unique_id=582709835 instance=ExtResource("1_ig7tw")]
-layout_mode = 2
+columns = 4
+script = ExtResource("1_0xm2m")
+grid = NodePath(".")

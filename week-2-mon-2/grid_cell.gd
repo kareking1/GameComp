@@ -7,7 +7,7 @@ var state = cell_state.UNFILLED
 
 
 func _on_state_changed() -> void:
-	print(state)
+	#print(state)
 	if state == cell_state.UNFILLED:
 		self.modulate = Color.WHITE
 		$cross.visible = false
