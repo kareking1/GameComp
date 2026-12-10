@@ -11,7 +11,7 @@ size = Vector3(20, 20, 0)
 
 [node name="World" type="Node2D" unique_id=758266787 node_paths=PackedStringArray("player_char")]
 script = ExtResource("1_fj7yv")
-player_char = NodePath("CharacterBody2D")
+player_char = NodePath("Player")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1078818399]
 position = Vector2(557.00006, 592.00006)
@@ -23,10 +23,10 @@ shape = SubResource("RectangleShape2D_3gngh")
 [node name="MeshInstance2D" type="MeshInstance2D" parent="Area2D" unique_id=1775983813]
 mesh = SubResource("BoxMesh_yf5fn")
 
-[node name="CharacterBody2D" parent="." unique_id=370073943 instance=ExtResource("1_f3sb7")]
+[node name="Player" parent="." unique_id=370073943 instance=ExtResource("1_f3sb7")]
 position = Vector2(93, 522)
 
-[node name="CharacterBody2D2" parent="." unique_id=652425539 instance=ExtResource("1_f3sb7")]
+[node name="Enemy" parent="." unique_id=652425539 instance=ExtResource("1_f3sb7")]
 position = Vector2(833, 523)
 scale = Vector2(-1, -1)
 
