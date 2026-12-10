@@ -6,6 +6,7 @@ enum State {IDLE, ATTACK, LUNGING}
 var current_hp = max_hp
 @export var current_state = State.IDLE
 var anim: AnimationTree
+signal on_player_hit()
 
 func take_damage(amount:int):
 	current_hp -= amount
