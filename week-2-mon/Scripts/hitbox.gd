@@ -18,5 +18,6 @@ func _ready():
 
 
 func _on_area_entered(area: Area2D) -> void:
+	if area.owner == owner: return
 	area.FighterNode.take_damage(damage)
 	get_parent().on_player_hit.emit()

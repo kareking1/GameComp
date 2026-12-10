@@ -17,5 +17,6 @@ func _ready():
 
 
 func _on_area_entered(area: Area2D) -> void:
+	if area.owner == owner: return
 	print("Hitbox detected")
 	print(FighterNode.current_hp)
