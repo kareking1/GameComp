@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://djbvfw3kpousc" path="res://character.tscn" id="1_f3sb7"]
 [ext_resource type="Script" uid="uid://cb4qqdjkm1xjy" path="res://character_movement.gd" id="1_fj7yv"]
+[ext_resource type="Script" uid="uid://croh46yk0wtp3" path="res://round_manager.gd" id="3_tlwt5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3gngh"]
 
@@ -28,3 +29,8 @@ position = Vector2(93, 522)
 [node name="CharacterBody2D2" parent="." unique_id=652425539 instance=ExtResource("1_f3sb7")]
 position = Vector2(833, 523)
 scale = Vector2(-1, -1)
+
+[node name="RoundManager" type="Node" parent="." unique_id=1421307904 node_paths=PackedStringArray("p1", "p2")]
+script = ExtResource("3_tlwt5")
+p1 = NodePath("../CharacterBody2D")
+p2 = NodePath("../CharacterBody2D2")
