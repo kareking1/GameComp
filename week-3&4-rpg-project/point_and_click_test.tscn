@@ -4,5 +4,6 @@
 
 [node name="Node2D" type="Node2D" unique_id=973547300]
 
-[node name="Area2D" parent="." unique_id=1103580063 instance=ExtResource("1_s0shn")]
+[node name="Cursor" parent="." unique_id=1103580063 instance=ExtResource("1_s0shn")]
 position = Vector2(175, 112)
+cursor_speed = 400.0

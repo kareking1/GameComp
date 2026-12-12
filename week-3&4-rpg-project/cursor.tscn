@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://bsf1csqs340kl"]
 
+[ext_resource type="Script" uid="uid://bmwch302d74by" path="res://cursor.gd" id="1_5l68f"]
 [ext_resource type="Texture2D" uid="uid://uh3f2juu4ng8" path="res://pointandclickcursor.png" id="1_fsq4c"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5l68f"]
 size = Vector2(100, 100)
 
-[node name="Area2D" type="Area2D" unique_id=1103580063]
+[node name="Cursor" type="CharacterBody2D" unique_id=1151667738]
+script = ExtResource("1_5l68f")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1042100825]
 position = Vector2(47.5, 45)
