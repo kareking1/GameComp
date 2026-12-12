@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://8tu1mav12lcr"]
+
+[ext_resource type="Script" uid="uid://m3qgtl11araf" path="res://Scripts/fighter.gd" id="1_jsnvx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8q6vd"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_r5x4d"]
+size = Vector2(15, 40)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qebdi"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0, 0, 0, 1)
+skew = Vector2(0.08, -0.01)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.9219579, 0.7987158, 3.85046e-07, 1)
+border_blend = true
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 6
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0.081415646, 0.082978666, 0.078872494, 1)
+shadow_size = 2
+shadow_offset = Vector2(0.5, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a40df"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.67454135, 0, 0.13206476, 0.45490196)
+skew = Vector2(0.08, -0.01)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.45882353, 0.45882353, 1)
+border_blend = true
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r5x4d"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(1, 1, 1, 0.10980392)
+skew = Vector2(0.1, -0.02)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=1075745512 node_paths=PackedStringArray("HealthBar", "NameNode")]
+sprite_frames = SubResource("SpriteFrames_8q6vd")
+script = ExtResource("1_jsnvx")
+HealthBar = NodePath("Healthbar")
+NameNode = NodePath("Name")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=2061493641]
+mesh = SubResource("QuadMesh_r5x4d")
+
+[node name="Healthbar" type="ProgressBar" parent="." unique_id=798432634]
+offset_left = -33.0
+offset_top = -40.0
+offset_right = 33.299995
+offset_bottom = -27.0
+theme_override_styles/background = SubResource("StyleBoxFlat_qebdi")
+theme_override_styles/fill = SubResource("StyleBoxFlat_a40df")
+value = 100.0
+show_percentage = false
+
+[node name="Name" type="RichTextLabel" parent="." unique_id=1838522382]
+propagate_maximum_size = true
+offset_left = -40.0
+offset_top = -72.0
+offset_right = 37.91429
+offset_bottom = -45.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+text = "Name"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+resize_font_to_fit = true
+
+[node name="Panel" type="Panel" parent="Name" unique_id=257849008]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_r5x4d")
