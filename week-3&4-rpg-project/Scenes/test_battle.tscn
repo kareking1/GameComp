@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bpt2lhiqvkanp"]
 
 [ext_resource type="Script" uid="uid://ylvyol8ympbi" path="res://Scripts/battle_manager.gd" id="1_qebdi"]
-[ext_resource type="PackedScene" uid="uid://8tu1mav12lcr" path="res://Scenes/generic_fighter.tscn" id="1_r5x4d"]
+[ext_resource type="PackedScene" uid="uid://8tu1mav12lcr" path="res://Prefabs/generic_fighter.tscn" id="1_r5x4d"]
 [ext_resource type="Script" uid="uid://drwebu11fth2" path="res://Scripts/player_fighter.gd" id="3_a40df"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qebdi"]

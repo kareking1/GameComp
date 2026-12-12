@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dukv1uns5db6y"]
 
-[ext_resource type="PackedScene" uid="uid://biblygpexev3u" path="res://Scenes/cursor.tscn" id="1_e7lep"]
-[ext_resource type="PackedScene" uid="uid://c1dqdqf01knxb" path="res://Scenes/PaC_node.tscn" id="2_ikicb"]
-[ext_resource type="PackedScene" uid="uid://c6pgsfj1hnokn" path="res://Scenes/dialogue_box.tscn" id="3_ikicb"]
+[ext_resource type="PackedScene" uid="uid://biblygpexev3u" path="res://Prefabs/cursor.tscn" id="1_e7lep"]
+[ext_resource type="PackedScene" uid="uid://c1dqdqf01knxb" path="res://Prefabs/PaC_node.tscn" id="2_ikicb"]
+[ext_resource type="PackedScene" uid="uid://c6pgsfj1hnokn" path="res://Prefabs/dialogue_box.tscn" id="3_ikicb"]
 
 [node name="Node2D" type="Node2D" unique_id=973547300]
 

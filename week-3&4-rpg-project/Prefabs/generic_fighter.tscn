@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://8tu1mav12lcr"]
 
-[ext_resource type="Script" uid="uid://m3qgtl11araf" path="res://Scripts/fighter.gd" id="1_jsnvx"]
+[ext_resource type="Script" uid="uid://m3qgtl11araf" path="res://Scripts/fighter.gd" id="1_wsmd1"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_8q6vd"]
 
@@ -65,7 +65,7 @@ corner_radius_bottom_left = 6
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=1075745512 node_paths=PackedStringArray("HealthBar", "NameNode")]
 sprite_frames = SubResource("SpriteFrames_8q6vd")
-script = ExtResource("1_jsnvx")
+script = ExtResource("1_wsmd1")
 HealthBar = NodePath("Healthbar")
 NameNode = NodePath("Name")
 

@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://hv7khb2pcyyj"]
+[gd_scene format=3 uid="uid://c1dqdqf01knxb"]
 
-[ext_resource type="Script" uid="uid://lsk0uev1pmwg" path="res://Scripts/pa_c_node.gd" id="1_x4lox"]
+[ext_resource type="Script" uid="uid://lsk0uev1pmwg" path="res://Scripts/pa_c_node.gd" id="1_nix8p"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_fqyyb"]
 
@@ -9,7 +9,8 @@ radius = 10.0
 height = 20.0
 
 [node name="Area2D" type="Area2D" unique_id=8244800]
-script = ExtResource("1_x4lox")
+script = ExtResource("1_nix8p")
+dialogue = Array[String](["test 1", "test line 2"])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=427441537]
 shape = SubResource("CircleShape2D_fqyyb")
