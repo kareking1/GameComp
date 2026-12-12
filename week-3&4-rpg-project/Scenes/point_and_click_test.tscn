@@ -1,7 +1,8 @@
-[gd_scene format=3 uid="uid://dh7v46auh32uk"]
+[gd_scene format=3 uid="uid://dukv1uns5db6y"]
 
-[ext_resource type="PackedScene" uid="uid://bsf1csqs340kl" path="res://Prefabs/cursor.tscn" id="1_e7lep"]
-[ext_resource type="PackedScene" uid="uid://hv7khb2pcyyj" path="res://Prefabs/PaC_node.tscn" id="2_ikicb"]
+[ext_resource type="PackedScene" uid="uid://biblygpexev3u" path="res://Scenes/cursor.tscn" id="1_e7lep"]
+[ext_resource type="PackedScene" uid="uid://c1dqdqf01knxb" path="res://Scenes/PaC_node.tscn" id="2_ikicb"]
+[ext_resource type="PackedScene" uid="uid://c6pgsfj1hnokn" path="res://Scenes/dialogue_box.tscn" id="3_ikicb"]
 
 [node name="Node2D" type="Node2D" unique_id=973547300]
 
@@ -11,6 +12,10 @@ cursor_speed = 400.0
 
 [node name="Area2D" parent="." unique_id=8244800 instance=ExtResource("2_ikicb")]
 position = Vector2(820, 121)
+dialogue = Array[String](["Does this work?", "yeah ok cool"])
 
 [node name="Area2D2" parent="." unique_id=1329928999 instance=ExtResource("2_ikicb")]
 position = Vector2(590, 424)
+dialogue = Array[String](["haha nice", "...", "...", "that's all"])
+
+[node name="CanvasLayer" parent="." unique_id=439768741 instance=ExtResource("3_ikicb")]

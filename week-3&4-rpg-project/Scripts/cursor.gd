@@ -2,6 +2,13 @@ extends CharacterBody2D
 
 @export var cursor_speed : float
 var current_node
+var dialogue_box
+var can_interact = true
+
+func _ready() -> void:
+	dialogue_box = get_node("/root/Node2D/CanvasLayer")
+	dialogue_box.dialogue_ended.connect(on_dialogue_ended)
+	#print(dialogue_box)
 
 func _physics_process(delta: float) -> void:
 	var finalMovement: Vector2
@@ -11,6 +18,15 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("interact"):
+	if event.is_action_pressed("interact") and can_interact:
 		if current_node:
-			print(current_node)
+			#print(current_node.dialogue)
+			dialogue_box.dialogue_started.emit(current_node.dialogue)
+			can_interact = false
+			set_physics_process(false)
+			
+func on_dialogue_ended():
+	print("ended")
+	set_physics_process(true)
+	await get_tree().process_frame
+	can_interact = true
