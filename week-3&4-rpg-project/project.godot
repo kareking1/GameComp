@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Week3&4-RPGProject"
-run/main_scene="uid://dh7v46auh32uk"
+run/main_scene="uid://dukv1uns5db6y"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://Images and Artwork/icon.svg"
 

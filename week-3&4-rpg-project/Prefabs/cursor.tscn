@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://uh3f2juu4ng8" path="res://Images and Artwork/pointandclickcursor.png" id="2_i7fis"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5l68f"]
-size = Vector2(100, 100)
+size = Vector2(80, 80)
 
 [node name="Cursor" type="CharacterBody2D" unique_id=1151667738]
 script = ExtResource("1_i7fis")
