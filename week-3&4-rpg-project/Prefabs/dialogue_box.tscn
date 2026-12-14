@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c6pgsfj1hnokn"]
 
-[ext_resource type="Script" uid="uid://rfpgvnctdvap" path="res://Scenes/dialogue_box.gd" id="1_hygrc"]
+[ext_resource type="Script" uid="uid://rfpgvnctdvap" path="res://Scripts/dialogue_box.gd" id="1_hygrc"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=439768741]
 offset = Vector2(210, 400)
