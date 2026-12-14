@@ -1,5 +1,5 @@
 extends Area2D
-
+class_name pac_node
 @export var dialogue : Array[String]
 @export var unlocked = true
 @export var flag : String
@@ -11,12 +11,13 @@ func _ready() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	body.current_node = self
-
+	body.modulate = Color.BLACK
 
 
 
 func _on_body_exited(body: Node2D) -> void:
 	body.current_node = null
+	body.modulate = Color.WHITE
 	
 func toggle_node(disable: bool):
 	if disable:

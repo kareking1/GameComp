@@ -30,8 +30,10 @@ func _input(event: InputEvent) -> void:
 			set_physics_process(false)
 			
 func on_dialogue_ended():
-	current_node.interactions_exhausted = true
-	print("ended")
-	set_physics_process(true)
-	await get_tree().process_frame
-	can_interact = true
+	if current_node is pac_node:
+		current_node.interactions_exhausted = true
+		set_physics_process(true)
+		await get_tree().process_frame
+		can_interact = true
+	elif current_node is pac_node_choice:
+		print("choice tba")

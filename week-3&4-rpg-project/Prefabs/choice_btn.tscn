@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bxbe0rd8bvpbr"]
+
+[node name="Button" type="Button" unique_id=1878958187]
+offset_right = 77.0
+offset_bottom = 27.0
+
+[node name="Label" type="Label" parent="." unique_id=491093466]
+layout_mode = 0
+offset_right = 77.0
+offset_bottom = 27.0
+text = "Testing"
+horizontal_alignment = 1
+vertical_alignment = 1
