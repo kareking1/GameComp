@@ -2,6 +2,8 @@ extends Area2D
 
 @export var dialogue : Array[String]
 @export var unlocked = true
+@export var flag : String
+@export var flag_dialogue : Array[String]
 var interactions_exhausted = false
 
 func _ready() -> void:

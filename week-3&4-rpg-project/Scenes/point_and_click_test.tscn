@@ -18,16 +18,22 @@ cursor_speed = 400.0
 [node name="Area2D" parent="." unique_id=8244800 instance=ExtResource("2_ikicb")]
 position = Vector2(820, 121)
 dialogue = Array[String](["Does this work?", "yeah ok cool"])
+flag = "talked_to_locked_node"
+flag_dialogue = Array[String](["Oh you talked to that guy", "he kinda sucks ngl"])
 
 [node name="Area2D2" parent="." unique_id=1329928999 instance=ExtResource("2_ikicb")]
 position = Vector2(590, 424)
 dialogue = Array[String](["haha nice", "...", "...", "that's all"])
+flag = "talked_to_locked_node"
+flag_dialogue = Array[String](["Bruh", "...", "...", "...", "moment"])
 
 [node name="CanvasLayer" parent="." unique_id=439768741 instance=ExtResource("3_ikicb")]
 
 [node name="Area2D3" parent="." unique_id=943463316 instance=ExtResource("2_ikicb")]
 position = Vector2(420, 169)
 unlocked = false
+flag = "talked_to_locked_node"
+flag_dialogue = Array[String](["Yeah what"])
 
 [node name="Label" type="Label" parent="." unique_id=834127593]
 offset_left = 65.0
