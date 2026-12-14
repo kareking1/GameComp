@@ -22,9 +22,9 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and can_interact:
 		if current_node:
 			#print(current_node.dialogue)
-			if Flags.dict.get(current_node.flag) == false:
+			if Flags.dict.get(current_node.flag) == false or current_node.flag == "":
 				dialogue_box.dialogue_started.emit(current_node.dialogue)
-			else:
+			elif Flags.dict.get(current_node.flag) and current_node.flag != "":
 				dialogue_box.dialogue_started.emit(current_node.flag_dialogue)
 			can_interact = false
 			set_physics_process(false)

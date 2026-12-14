@@ -42,3 +42,7 @@ offset_right = 219.0
 offset_bottom = 349.0
 text = "locked node flag: "
 script = ExtResource("5_jlpvb")
+
+[node name="Area2D4" parent="." unique_id=1784548480 instance=ExtResource("2_ikicb")]
+position = Vector2(1002, 331)
+dialogue = Array[String](["This doesn't have a flag associated with it", "carry on"])
