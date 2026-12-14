@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://dukv1uns5db6y"]
 
+[ext_resource type="Script" uid="uid://cttiplee23nfg" path="res://Scripts/point_and_click_test.gd" id="1_e3udm"]
 [ext_resource type="PackedScene" uid="uid://biblygpexev3u" path="res://Prefabs/cursor.tscn" id="1_e7lep"]
 [ext_resource type="PackedScene" uid="uid://c1dqdqf01knxb" path="res://Prefabs/PaC_node.tscn" id="2_ikicb"]
 [ext_resource type="PackedScene" uid="uid://c6pgsfj1hnokn" path="res://Prefabs/dialogue_box.tscn" id="3_ikicb"]
+[ext_resource type="Script" uid="uid://ndmgv2pa3myb" path="res://Scripts/test_label.gd" id="5_jlpvb"]
 
-[node name="Node2D" type="Node2D" unique_id=973547300]
+[node name="Node2D" type="Node2D" unique_id=973547300 node_paths=PackedStringArray("locked_node", "tracked_nodes")]
+script = ExtResource("1_e3udm")
+locked_node = NodePath("Area2D3")
+tracked_nodes = [NodePath("Area2D"), NodePath("Area2D2")]
 
 [node name="Cursor" parent="." unique_id=1103580063 instance=ExtResource("1_e7lep")]
 position = Vector2(175, 112)
@@ -19,3 +24,15 @@ position = Vector2(590, 424)
 dialogue = Array[String](["haha nice", "...", "...", "that's all"])
 
 [node name="CanvasLayer" parent="." unique_id=439768741 instance=ExtResource("3_ikicb")]
+
+[node name="Area2D3" parent="." unique_id=943463316 instance=ExtResource("2_ikicb")]
+position = Vector2(420, 169)
+unlocked = false
+
+[node name="Label" type="Label" parent="." unique_id=834127593]
+offset_left = 65.0
+offset_top = 298.0
+offset_right = 219.0
+offset_bottom = 349.0
+text = "locked node flag: "
+script = ExtResource("5_jlpvb")

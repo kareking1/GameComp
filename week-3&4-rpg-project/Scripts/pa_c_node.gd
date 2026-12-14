@@ -1,7 +1,11 @@
 extends Area2D
 
 @export var dialogue : Array[String]
+@export var unlocked = true
+var interactions_exhausted = false
 
+func _ready() -> void:
+	toggle_node(!unlocked)
 
 func _on_body_entered(body: Node2D) -> void:
 	body.current_node = self
@@ -11,3 +15,12 @@ func _on_body_entered(body: Node2D) -> void:
 
 func _on_body_exited(body: Node2D) -> void:
 	body.current_node = null
+	
+func toggle_node(disable: bool):
+	if disable:
+		$CollisionShape2D.disabled = true
+		modulate = Color.DARK_GRAY
+	else:
+		unlocked = true
+		$CollisionShape2D.disabled = false
+		modulate = Color.WHITE

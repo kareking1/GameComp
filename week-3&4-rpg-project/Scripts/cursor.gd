@@ -9,6 +9,7 @@ func _ready() -> void:
 	dialogue_box = get_node("/root/Node2D/CanvasLayer")
 	dialogue_box.dialogue_ended.connect(on_dialogue_ended)
 	#print(dialogue_box)
+	#print("Flag ", Flags.dict.get("talked_to_both"))
 
 func _physics_process(delta: float) -> void:
 	var finalMovement: Vector2
@@ -26,6 +27,7 @@ func _input(event: InputEvent) -> void:
 			set_physics_process(false)
 			
 func on_dialogue_ended():
+	current_node.interactions_exhausted = true
 	print("ended")
 	set_physics_process(true)
 	await get_tree().process_frame
