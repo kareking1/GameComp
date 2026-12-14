@@ -1,6 +1,8 @@
 extends Node
 class_name Fighter
 
+enum TeamType { PLAYER, ENEMY, ANY }
+
 @export var max_health: float = 400
 @export var armor: int = 5
 @export var strength: int = 16
@@ -13,6 +15,7 @@ class_name Fighter
 @export var test = 3.0
 var test2 = 0.0
 var current_health: float = max_health
+var team = TeamType.ENEMY
 signal take_damage(damage: Damage)
 signal death()
 
