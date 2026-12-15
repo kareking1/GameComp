@@ -30,10 +30,11 @@ func _input(event: InputEvent) -> void:
 			set_physics_process(false)
 			
 func on_dialogue_ended():
-	if current_node is pac_node:
+	if not current_node is pac_node_choice:
 		current_node.interactions_exhausted = true
 		set_physics_process(true)
 		await get_tree().process_frame
 		can_interact = true
 	elif current_node is pac_node_choice:
-		print("choice tba")
+		print("Hello")
+		dialogue_box.add_buttons(current_node.choices, current_node.flag)

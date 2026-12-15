@@ -1,13 +1,18 @@
 [gd_scene format=3 uid="uid://bxbe0rd8bvpbr"]
 
-[node name="Button" type="Button" unique_id=1878958187]
-offset_right = 77.0
+[ext_resource type="Script" uid="uid://bcn7qwkndy7gh" path="res://Scripts/choice_btn.gd" id="1_1hu86"]
+
+[node name="Button" type="Button" unique_id=1878958187 node_paths=PackedStringArray("label")]
+custom_minimum_size = Vector2(10, 40)
+offset_right = 177.0
 offset_bottom = 27.0
+script = ExtResource("1_1hu86")
+label = NodePath("Label")
 
 [node name="Label" type="Label" parent="." unique_id=491093466]
 layout_mode = 0
-offset_right = 77.0
-offset_bottom = 27.0
+offset_right = 177.0
+offset_bottom = 40.0
 text = "Testing"
 horizontal_alignment = 1
 vertical_alignment = 1

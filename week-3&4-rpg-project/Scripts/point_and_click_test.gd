@@ -2,6 +2,7 @@ extends Node2D
 
 @export var locked_node : Area2D
 @export var tracked_nodes : Array[Area2D]
+@export var choice_node : Area2D
 	
 func _ready() -> void:
 	$CanvasLayer.dialogue_ended.connect(on_dialogue_ended)
