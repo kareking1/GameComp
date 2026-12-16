@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Statsheet" format=3 uid="uid://c2h7jmfu3hkj6"]
+
+[ext_resource type="Resource" uid="uid://bfco5ms4ekpkj" path="res://Scripts/Stats/magicity.tres" id="1_4nvai"]
+[ext_resource type="Script" uid="uid://cct8fkfnivvef" path="res://Scripts/Stats/statsheet.gd" id="2_od6aj"]
+[ext_resource type="Resource" uid="uid://bf4857a5dde7y" path="res://Scripts/Stats/strength.tres" id="3_ehik0"]
+
+[resource]
+script = ExtResource("2_od6aj")
+metadata/_custom_type_script = "uid://cct8fkfnivvef"

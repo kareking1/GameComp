@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Stat" format=3 uid="uid://dll3i44jrso4o"]
+
+[ext_resource type="Script" uid="uid://rdt8iq8ec5dv" path="res://Scripts/Stats/stat.gd" id="1_x3ge8"]
+
+[resource]
+script = ExtResource("1_x3ge8")
+name = "Magic Armor"
+value = 2
+metadata/_custom_type_script = "uid://rdt8iq8ec5dv"

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Stat" format=3 uid="uid://bfco5ms4ekpkj"]
+
+[ext_resource type="Script" uid="uid://rdt8iq8ec5dv" path="res://Scripts/Stats/stat.gd" id="1_l12ho"]
+
+[resource]
+script = ExtResource("1_l12ho")
+name = "Magicity"
+metadata/_custom_type_script = "uid://rdt8iq8ec5dv"

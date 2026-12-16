@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Stat" format=3 uid="uid://bf4857a5dde7y"]
+
+[ext_resource type="Script" uid="uid://rdt8iq8ec5dv" path="res://Scripts/Stats/stat.gd" id="1_euqmg"]
+
+[resource]
+script = ExtResource("1_euqmg")
+name = "Strength"
+metadata/_custom_type_script = "uid://rdt8iq8ec5dv"

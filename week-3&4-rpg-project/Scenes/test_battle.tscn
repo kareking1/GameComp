@@ -2,7 +2,14 @@
 
 [ext_resource type="Script" uid="uid://ylvyol8ympbi" path="res://Scripts/battle_manager.gd" id="1_qebdi"]
 [ext_resource type="PackedScene" uid="uid://8tu1mav12lcr" path="res://Prefabs/generic_fighter.tscn" id="1_r5x4d"]
-[ext_resource type="Script" uid="uid://drwebu11fth2" path="res://Scripts/player_fighter.gd" id="3_a40df"]
+[ext_resource type="Script" uid="uid://drwebu11fth2" path="res://Scripts/Fighters/player_fighter.gd" id="3_a40df"]
+[ext_resource type="Resource" uid="uid://bfco5ms4ekpkj" path="res://Scripts/Stats/magicity.tres" id="4_8jdhn"]
+[ext_resource type="Resource" uid="uid://biss2ln704pw6" path="res://Scripts/Stats/armor.tres" id="4_e08h4"]
+[ext_resource type="Script" uid="uid://cct8fkfnivvef" path="res://Scripts/Stats/statsheet.gd" id="5_gdbmr"]
+[ext_resource type="Resource" uid="uid://calb17vyvp6h5" path="res://Scripts/Stats/health.tres" id="5_rvxmf"]
+[ext_resource type="Resource" uid="uid://bf4857a5dde7y" path="res://Scripts/Stats/strength.tres" id="6_im0qb"]
+[ext_resource type="Resource" uid="uid://dll3i44jrso4o" path="res://Scripts/Stats/magic_armor.tres" id="6_rvxmf"]
+[ext_resource type="Resource" uid="uid://cc6jg7pdvjtcc" path="res://Scripts/Stats/speed.tres" id="8_yxv67"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qebdi"]
 content_margin_left = 0.0
@@ -15,6 +22,10 @@ corner_radius_top_right = 3
 corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 corner_detail = 5
+
+[sub_resource type="Resource" id="Resource_l12ho"]
+script = ExtResource("5_gdbmr")
+metadata/_custom_type_script = "uid://cct8fkfnivvef"
 
 [node name="BattleScene" type="Node2D" unique_id=1799301702 node_paths=PackedStringArray("victory_panel")]
 script = ExtResource("1_qebdi")
@@ -54,10 +65,9 @@ vertical_alignment = 1
 [node name="Enemy" parent="Fighters" unique_id=1075745512 instance=ExtResource("1_r5x4d")]
 position = Vector2(414, 315)
 fighter_name = "Enemy"
-test = 1.5
 
 [node name="Player" parent="Fighters" unique_id=716711426 instance=ExtResource("1_r5x4d")]
 position = Vector2(724, 315)
 script = ExtResource("3_a40df")
 fighter_name = "Player"
-test = 2.0
+stats = SubResource("Resource_l12ho")

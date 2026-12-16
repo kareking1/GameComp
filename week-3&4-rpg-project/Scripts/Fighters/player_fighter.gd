@@ -5,4 +5,4 @@ func _ready():
 	team = TeamType.PLAYER
 
 func _on_death():
-	get_node("/root/BattleScene").player_died.emit()
+	get_node(BattleManager.path_to_battle_manager()).player_died.emit()
