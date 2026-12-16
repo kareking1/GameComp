@@ -31,9 +31,9 @@ func toggle_node(disable: bool):
 		modulate = Color.WHITE
 		
 func start_dialogue():
-	if Flags.dict.get(flag) == false or flag == "":
+	if Flags.dict.get(flag) == 0 or flag == "":
 		dialogue_box.dialogue_started.emit(dialogue)
-	elif Flags.dict.get(flag) and flag != "":
+	elif Flags.dict.get(flag) == 1 and flag != "":
 		dialogue_box.dialogue_started.emit(flag_dialogue)
 	if not dialogue_box.dialogue_ended.is_connected(on_dialogue_ended):
 		dialogue_box.dialogue_ended.connect(on_dialogue_ended)
