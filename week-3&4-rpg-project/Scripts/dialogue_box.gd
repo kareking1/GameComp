@@ -52,7 +52,7 @@ func display_text(text: String):
 		
 func add_buttons(dict: Dictionary, flag: String):
 	for choice in dict:
-		print(choice)
+		#print(choice)
 		var btn = btn_scene.instantiate()
 		btn.choice_id = choice
 		btn.label.text = dict.get(choice)

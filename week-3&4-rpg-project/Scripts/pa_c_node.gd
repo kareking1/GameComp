@@ -5,8 +5,10 @@ class_name pac_node
 @export var flag : String
 @export var flag_dialogue : Array[String]
 var interactions_exhausted = false
+var dialogue_box
 
 func _ready() -> void:
+	dialogue_box = get_node("/root/Node2D/CanvasLayer")
 	toggle_node(!unlocked)
 
 func _on_body_entered(body: Node2D) -> void:
@@ -27,3 +29,15 @@ func toggle_node(disable: bool):
 		unlocked = true
 		$CollisionShape2D.disabled = false
 		modulate = Color.WHITE
+		
+func start_dialogue():
+	if Flags.dict.get(flag) == false or flag == "":
+		dialogue_box.dialogue_started.emit(dialogue)
+	elif Flags.dict.get(flag) and flag != "":
+		dialogue_box.dialogue_started.emit(flag_dialogue)
+	if not dialogue_box.dialogue_ended.is_connected(on_dialogue_ended):
+		dialogue_box.dialogue_ended.connect(on_dialogue_ended)
+	
+func on_dialogue_ended():
+	interactions_exhausted = true
+	dialogue_box.dialogue_ended.disconnect(on_dialogue_ended)

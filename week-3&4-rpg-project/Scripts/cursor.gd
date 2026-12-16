@@ -21,20 +21,22 @@ func _physics_process(delta: float) -> void:
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and can_interact:
 		if current_node:
+			current_node.start_dialogue()
 			#print(current_node.dialogue)
-			if Flags.dict.get(current_node.flag) == false or current_node.flag == "":
-				dialogue_box.dialogue_started.emit(current_node.dialogue)
-			elif Flags.dict.get(current_node.flag) and current_node.flag != "":
-				dialogue_box.dialogue_started.emit(current_node.flag_dialogue)
+			#if Flags.dict.get(current_node.flag) == false or current_node.flag == "":
+			#	dialogue_box.dialogue_started.emit(current_node.dialogue)
+			#elif Flags.dict.get(current_node.flag) and current_node.flag != "":
+			#	dialogue_box.dialogue_started.emit(current_node.flag_dialogue)
 			can_interact = false
 			set_physics_process(false)
 			
 func on_dialogue_ended():
 	if not current_node is pac_node_choice:
-		current_node.interactions_exhausted = true
 		set_physics_process(true)
 		await get_tree().process_frame
 		can_interact = true
-	elif current_node is pac_node_choice:
-		print("Hello")
-		dialogue_box.add_buttons(current_node.choices, current_node.flag)
+	else:
+		if current_node.choice_made:
+			set_physics_process(true)
+			await get_tree().process_frame
+			can_interact = true

@@ -19,7 +19,8 @@ choice_dialogue = {
 1: "Screw you then"
 }
 dialogue = Array[String](["Hey can you help me with something real quick"])
-flag = "accepted_request"
+flag = "answered_request"
+flag_dialogue = Array[String](["you already made your choice"])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=427441537]
 shape = SubResource("CircleShape2D_fqyyb")
