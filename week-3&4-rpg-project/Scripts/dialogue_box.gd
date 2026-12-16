@@ -5,9 +5,11 @@ var current_line = 0
 var current_arr : Array[String]
 var typing_speed: float = 30
 var typing_time: float
+var btn_scene = preload("res://Prefabs/choice_btn.tscn")
 
 signal dialogue_started(text: Array[String])
 signal dialogue_ended()
+signal choice_made(choice: int)
 
 func _ready() -> void:
 	$Panel.visible = false
@@ -36,6 +38,9 @@ func end_dialogue():
 	in_dialogue = false
 	dialogue_ended.emit()
 	
+func clear_box():
+	print("will add")
+	
 func display_text(text: String):
 	$Panel/RichTextLabel.text = text
 	$Panel/RichTextLabel.visible_characters = 0
@@ -44,3 +49,21 @@ func display_text(text: String):
 		typing_time += get_process_delta_time()
 		$Panel/RichTextLabel.visible_characters = typing_speed * typing_time as int
 		await get_tree().process_frame
+		
+func add_buttons(dict: Dictionary, flag: String):
+	for choice in dict:
+		#print(choice)
+		var btn = btn_scene.instantiate()
+		btn.choice_id = choice
+		btn.label.text = dict.get(choice)
+		btn.flag = flag
+		$ChoiceContainer.add_child(btn)
+		btn.pressed.connect(on_btn_pressed.bind(btn))
+		
+func on_btn_pressed(button):
+	if button.flag == "accepted_request":
+		if button.choice_id == 0:
+			Flags.dict.set(button.flag, true)
+	for btn in $ChoiceContainer.get_children():
+		btn.queue_free()
+	choice_made.emit(button.choice_id)
